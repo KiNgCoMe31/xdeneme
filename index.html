@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #1a1a2e; /* Koyu lacivert bir renk */
+    /* Veya düz renk istemiyorsan: */
+    /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee;
+}
+
+/* KART */
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 40px 30px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1e3c72, #6a4ce3);
+  color: #fff;
+  box-shadow: 0 15px 40px rgba(0,0,0,.3);
+}
+
+.login-card h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.login-card p {
+  text-align: center;
+  opacity: .9;
+  margin-bottom: 30px;
+}
+
+/* INPUTLAR */
+.field {
+  margin-bottom: 25px;
+}
+
+.field label {
+  font-size: 14px;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px 5px;
+  margin-top: 8px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid rgba(255,255,255,.6);
+  color: white;
+  font-size: 15px;
+}
+
+.field input:focus {
+  outline: none;
+  border-bottom-color: #fff;
+}
+
+/* OPTIONS */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.options a {
+  color: #fff;
+  text-decoration: none;
+  opacity: .85;
+}
+
+/* BUTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  background: #b56bff;
+  color: white;
+  font-size: 16px;
+}
+
+/* SIGN UP */
+.signup {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.signup a {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-card">
+  <h1>Welcome</h1>
+  <p>Sign in to your account</p>
+
+  <div class="field">
+    <label>Email address</label>
+    <input type="email">
+  </div>
+
+  <div class="field">
+    <label>Password</label>
+    <input type="password">
+  </div>
+
+  <div class="options">
+    <label><input type="checkbox"> Remember me</label>
+    <a href="#">Forgot your password?</a>
+  </div>
+
+  <button>Sign In</button>
+
+  <div class="signup">
+    Don't have an account? <a href="#">Sign up</a>
+  </div>
+</div>
+
+</body>
+</html>
